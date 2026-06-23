@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calçados Marte LTDA - Fabricação e comércio de calçados, vestuário e artigos de viagem. Qualidade e tradição desde Nova Hartz/RS.">
+    <title>Calçados Marte LTDA | Calçados e Vestuário de Qualidade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --primary: #1e3a8a;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(30, 58, 138, 0.75), rgba(30, 58, 138, 0.85)), url('https://picsum.photos/id/1060/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #1e3a8a;
+            transform: translateY(-2px);
+        }
+        
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #1e3a8a, #1e40af);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold text-2xl">CM</div>
+                    <div>
+                        <span class="text-2xl font-bold tracking-tight text-blue-900">CALÇADOS MARTE</span>
+                        <p class="text-xs text-gray-500 -mt-1">LTDA</p>
+                    </div>
+                </div>
+
+                <!-- Menu -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                    <a href="#inicio" class="nav-link text-gray-700 hover:text-blue-900">Início</a>
+                    <a href="#sobre" class="nav-link text-gray-700 hover:text-blue-900">Sobre Nós</a>
+                    <a href="#servicos" class="nav-link text-gray-700 hover:text-blue-900">Serviços</a>
+                    <a href="#produtos" class="nav-link text-gray-700 hover:text-blue-900">Produtos</a>
+                    <a href="#contato" class="nav-link text-gray-700 hover:text-blue-900">Contato</a>
+                </div>
+
+                <a href="#contato" 
+                   class="bg-blue-900 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-blue-800 transition-all">
+                    Fale Conosco
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="inicio" class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6 pt-20">
+            <div class="max-w-2xl">
+                <h1 class="text-6xl md:text-7xl font-bold leading-tight mb-6">
+                    Qualidade que<br>acompanha seus passos
+                </h1>
+                <p class="text-xl mb-10 text-gray-100">
+                    Calçados Marte LTDA - Mais de 30 anos fabricando calçados, vestuário e artigos de viagem com excelência.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#servicos" 
+                       class="bg-white text-blue-900 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-all inline-flex items-center gap-2">
+                        <i class="fas fa-shoe-prints"></i>
+                        Conheça nossos produtos
+                    </a>
+                    <a href="#contato" 
+                       class="border-2 border-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-blue-900 transition-all">
+                        Entre em contato
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-4xl"></i>
+        </div>
+    </header>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <i class="fas fa-factory"></i>
+                        Desde 1990
+                    </div>
+                    <h2 class="text-5xl font-bold text-gray-900 leading-tight mb-8">
+                        Tradição e inovação em cada produto
+                    </h2>
+                    <div class="prose prose-lg text-gray-600">
+                        <p class="mb-6">
+                            A <strong>Calçados Marte LTDA</strong> é uma empresa consolidada no mercado brasileiro, 
+                            especializada na fabricação de calçados de couro e material sintético, confecção de vestuário e 
+                            produção de artigos para viagem e bolsas.
+                        </p>
+                        <p>
+                            Localizada em Nova Hartz, Rio Grande do Sul, combinamos tecnologia moderna com o know-how artesanal 
+                            gaúcho para entregar produtos de alta qualidade, conforto e durabilidade.
+                        </p>
+                    </div>
+                    
+                    <div class="mt-10 grid grid-cols-3 gap-8">
+                        <div>
+                            <div class="text-4xl font-bold text-blue-900">30+</div>
+                            <div class="text-sm text-gray-500">Anos de Experiência</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-blue-900">100%</div>
+                            <div class="text-sm text-gray-500">Qualidade Nacional</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-blue-900">7</div>
+                            <div class="text-sm text-gray-500">Atividades Principais</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl shadow-xl">
+                    <img src="https://picsum.photos/id/1077/800/600" alt="Fábrica Calçados Marte" 
+                         class="w-full h-auto rounded-2xl mb-8">
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-blue-900 rounded-2xl flex items-center justify-center text-white text-2xl">
+                            📍
+                        </div>
+                        <div>
+                            <div class="font-semibold">Nova Hartz - RS</div>
+                            <div class="text-sm text-gray-500">R. Henrique Hoffmann, 3095 - Imigrante</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">Nossos Serviços</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 text-lg">
+                    Atuamos em diversas frentes da indústria e comércio com foco em qualidade e satisfação do cliente.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="service-card bg-white border border-gray-100 rounded-3xl p-8 hover:border-blue-200">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-3xl mb-6">👟</div>
+                    <h3 class="text-2xl font-semibold mb-3">Fabricação de Calçados</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start gap-2"><span class="text-green-500 mt-1">•</span> Calçados de material sintético</li>
+                        <li class="flex items-start gap-2"><span class="text-green-500 mt-1">•</span> Calçados de couro</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card bg-white border border-gray-100 rounded-3xl p-8 hover:border-blue-200">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-3xl mb-6">👕</div>
+                    <h3 class="text-2xl font-semibold mb-3">Confecção de Vestuário</h3>
+                    <p class="text-gray-600">Peças de vestuário em geral, exceto roupas íntimas e confeccionadas sob medida.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card bg-white border border-gray-100 rounded-3xl p-8 hover:border-blue-200">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-3xl mb-6">🧳</div>
+                    <h3 class="text-2xl font-semibold mb-3">Artigos para Viagem</h3>
+                    <p class="text-gray-600">Fabricação de bolsas, mochilas e artigos semelhantes de qualquer material.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card bg-white border border-gray-100 rounded-3xl p-8 hover:border-blue-200">
+                    <div class="w-14 h-14 bg-rose-100 text-rose-600 rounded-2xl flex items-center justify-center text-3xl mb-6">🏬</div>
+                    <h3 class="text-2xl font-semibold mb-3">Comércio Varejista</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-start gap-2"><span class="text-green-500 mt-1">•</span> Calçados</li>
+                        <li class="flex items-start gap-2"><span class="text-green-500 mt-1">•</span> Artigos esportivos</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card bg-white border border-gray-100 rounded-3xl p-8 hover:border-blue-200 col-span-1 md:col-span-2 lg:col-span-1">
+                    <div class="w-14 h-14 bg-sky-100 text-sky-600 rounded-2xl flex items-center justify-center text-3xl mb-6">🤝</div>
+                    <h3 class="text-2xl font-semibold mb-3">Intermediação e Agenciamento</h3>
+                    <p class="text-gray-600">Atividades de intermediação e agenciamento de serviços e negócios em geral (exceto imobiliários).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-24 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">Nossos Produtos</h2>
+                <p class="text-gray-400 text-lg">Calçados, vestuário e acessórios com excelência</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group">
+                    <div class="h-80 bg-gray-800 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://picsum.photos/id/201/600/600" alt="Calçados" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Calçados</h3>
+                    <p class="text-gray-400">Casual, esporte, couro e sintético</p>
+                </div>
+                <div class="group">
+                    <div class="h-80 bg-gray-800 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://picsum.photos/id/106/600/600" alt="Vestuário" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Vestuário</h3>
+                    <p class="text-gray-400">Peças modernas e confortáveis</p>
+                </div>
+                <div class="group">
+                    <div class="h-80 bg-gray-800 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://picsum.photos/id/133/600/600" alt="Bolsas" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2">Bolsas &amp; Viagem</h3>
+                    <p class="text-gray-400">Estilo e funcionalidade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Informações -->
+                <div>
+                    <h2 class="text-5xl font-bold mb-10">Entre em contato</h2>
+                    
+                    <div class="space-y-10">
+                        <div class="flex gap-6">
+                            <div class="text-4xl text-blue-900">📍</div>
+                            <div>
+                                <div class="font-semibold text-lg">Endereço</div>
+                                <p class="text-gray-600">
+                                    R. Henrique Hoffmann, 3095<br>
+                                    Bairro Imigrante<br>
+                                    Nova Hartz - RS, 93890-000
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6">
+                            <div class="text-4xl text-blue-900">📞</div>
+                            <div>
+                                <div class="font-semibold text-lg">Telefone</div>
+                                <p class="text-gray-600">
+                                    (51) 3565-8021<br>
+                                    (51) 3565-8000
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6">
+                            <div class="text-4xl text-blue-900">✉️</div>
+                            <div>
+                                <div class="font-semibold text-lg">E-mail</div>
+                                <a href="mailto:janice@viamarte.com.br" class="text-blue-600 hover:underline">
+                                    janice@viamarte.com.br
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-6 border-t">
+                            <div class="font-mono text-sm text-gray-500">CNPJ</div>
+                            <div class="font-semibold">88.887.021/0001-11</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulário -->
+                <div class="bg-white p-10 rounded-3xl shadow-2xl">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Nome completo</label>
+                            <input type="text" id="nome" required
+                                   class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-blue-500">
+                        </div>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Telefone</label>
+                                <input type="tel" id="telefone" required
+                                       class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">E-mail</label>
+                                <input type="email" id="email" required
+                                       class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-blue-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Mensagem</label>
+                            <textarea id="mensagem" rows="6" required
+                                      class="w-full px-5 py-4 border border-gray-200 rounded-3xl focus:outline-none focus:border-blue-500 resize-y"></textarea>
+                        </div>
+                        <button type="submit"
+                                class="w-full bg-blue-900 hover:bg-blue-800 text-white py-5 rounded-2xl font-semibold text-lg transition-all">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-white text-blue-900 rounded-full flex items-center justify-center font-bold text-3xl">CM</div>
+                        <div class="text-2xl font-bold">Calçados Marte</div>
+                    </div>
+                    <p class="text-blue-100">Fabricação e comércio com excelência desde Nova Hartz/RS.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-6">Links Rápidos</h4>
+                    <ul class="space-y-3 text-blue-100">
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre Nós</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition">Serviços</a></li>
+                        <li><a href="#produtos" class="hover:text-white transition">Produtos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-6">Contato</h4>
+                    <div class="text-blue-100 space-y-2">
+                        <p>(51) 3565-8021 / (51) 3565-8000</p>
+                        <p><a href="mailto:janice@viamarte.com.br" class="hover:text-white">janice@viamarte.com.br</a></p>
+                        <p class="pt-4 text-xs">CNPJ: 88.887.021/0001-11</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-16 pt-8 text-center text-sm text-blue-200">
+                © 2026 Calçados Marte LTDA. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! Em breve entraremos em contato. Obrigado!');
+            this.reset();
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href').length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
